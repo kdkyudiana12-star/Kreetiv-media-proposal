@@ -255,6 +255,38 @@
     font-weight:600;
     font-style:normal;
   }
+  .pricing-grid{
+    display:grid;gap:16px;grid-template-columns:1fr;
+    margin-bottom:32px;
+  }
+  @media (min-width:640px){ .pricing-grid{grid-template-columns:repeat(3,1fr);gap:20px;} }
+  .price-card{
+    border:1px solid var(--line);border-radius:10px;
+    padding:28px 26px;background:var(--bg-alt);
+  }
+  .price-card:nth-child(2){border-color:var(--gold-dim);}
+  .price-tier{
+    font-size:11px;letter-spacing:0.14em;text-transform:uppercase;
+    color:var(--cream-faint);font-weight:600;margin-bottom:14px;
+  }
+  .price-amount{
+    font-family:'Cormorant Garamond',serif;
+    font-size:34px;color:var(--gold);margin-bottom:22px;
+  }
+  .price-amount span{
+    font-family:'Montserrat',sans-serif;
+    font-size:11.5px;color:var(--cream-faint);font-weight:500;letter-spacing:0.02em;
+  }
+  .price-specs{list-style:none;display:flex;flex-direction:column;gap:10px;}
+  .price-specs li{
+    font-size:14px;color:var(--cream-dim);
+    display:flex;align-items:baseline;gap:8px;
+  }
+  .price-n{
+    font-family:'Cormorant Garamond',serif;
+    font-size:18px;color:var(--cream);min-width:1.4em;
+  }
+
   .scope-grid{
     display:grid;gap:1px;background:var(--line);
     border:1px solid var(--line);border-radius:10px;overflow:hidden;
@@ -279,15 +311,6 @@
     margin-bottom:40px;
   }
   .client-list span{color:var(--cream-dim);}
-  .cap-stats{
-    display:grid;gap:1px;background:var(--line);
-    border:1px solid var(--line);border-radius:10px;overflow:hidden;
-    margin-bottom:40px;grid-template-columns:1fr;
-  }
-  @media (min-width:640px){ .cap-stats{grid-template-columns:repeat(3,1fr);} }
-  .cap-item{background:var(--bg-alt);padding:22px 20px;text-align:left;}
-  .cap-item .n{font-family:'Cormorant Garamond',serif;font-size:26px;color:var(--gold);margin-bottom:6px;}
-  .cap-item .l{font-size:11.5px;color:var(--cream-faint);line-height:1.5;}
 
   .approval-flow{
     display:flex;flex-wrap:wrap;gap:0;align-items:stretch;margin-bottom:8px;
@@ -452,8 +475,8 @@
 <section>
   <div class="wrap">
     <div class="eyebrow">04 — the adaptation</div>
-    <h2>red bull's playbook doesn't copy-paste to a kids' nutrition brand. here's what changes.</h2>
-    <p class="lede">red bull can hide the product and go full extreme-sport-danger because their audience is adults choosing a lifestyle. milo's core audience is kids — every asset featuring a minor needs parental consent, careful framing, and messaging that fits nestlé's marketing-to-children standards. "raw and unscripted" is the right instinct. it needs a nestlé-safe version, not a copy of red bull's.</p>
+    <h2>red bull's playbook doesn't copy-paste to milo. here's what changes.</h2>
+    <p class="lede">milo is for everyone chasing focus and energy — not one age group, and not adults choosing an extreme lifestyle the way red bull's audience does. red bull can hide the product and lean into danger; milo's story is effort and spirit, not risk. and because school and youth events are part of that story, any asset featuring a minor still needs parental consent, careful framing, and messaging that fits nestlé's standards. "raw and unscripted" is the right instinct — it needs a nestlé-safe version, not a copy of red bull's.</p>
 
     <div class="adapt-table">
       <div class="adapt-row">
@@ -517,32 +540,50 @@
   <div class="wrap">
     <div class="eyebrow">06 — the scope</div>
     <h2>what you'd actually be signing.</h2>
-    <p class="lede">figures below are placeholders — marked in gold — for kreetiv and milo maldives to finalize together. the structure is real; the numbers are the next conversation.</p>
+    <p class="lede">three monthly retainer tiers, scaled by output. every tier includes the consent-and-compliance review pass described in "the adaptation" — no asset posts without it.</p>
+
+    <div class="pricing-grid">
+      <div class="price-card">
+        <div class="price-tier">basic</div>
+        <div class="price-amount">550 <span>usd/mo</span></div>
+        <ul class="price-specs">
+          <li><span class="price-n">10</span> videos</li>
+          <li><span class="price-n">5</span> posts</li>
+          <li><span class="price-n">16</span> stories</li>
+        </ul>
+      </div>
+      <div class="price-card">
+        <div class="price-tier">standard</div>
+        <div class="price-amount">970 <span>usd/mo</span></div>
+        <ul class="price-specs">
+          <li><span class="price-n">15</span> videos</li>
+          <li><span class="price-n">08</span> posts</li>
+          <li><span class="price-n">23</span> stories</li>
+        </ul>
+      </div>
+      <div class="price-card">
+        <div class="price-tier">premium</div>
+        <div class="price-amount">1,300 <span>usd/mo</span></div>
+        <ul class="price-specs">
+          <li><span class="price-n">20</span> videos</li>
+          <li><span class="price-n">10</span> posts</li>
+          <li><span class="price-n">30</span> stories</li>
+        </ul>
+      </div>
+    </div>
 
     <div class="scope-grid">
       <div class="scope-item">
-        <div class="adapt-label">monthly deliverables</div>
-        <p><span class="placeholder">[X]</span> short-form videos, <span class="placeholder">[X]</span> stills/carousel posts, <span class="placeholder">[X]</span> stories per month.</p>
-      </div>
-      <div class="scope-item">
         <div class="adapt-label">cadence</div>
-        <p>posting schedule tied to milo's actual event calendar — tournaments, school events, and a baseline of <span class="placeholder">[X]</span> posts/week between events to keep the page alive.</p>
-      </div>
-      <div class="scope-item">
-        <div class="adapt-label">pricing</div>
-        <p><span class="placeholder">[$X / month]</span> retainer, covering production, editing, and the compliance review pass described above.</p>
+        <p>posting schedule tied to milo's actual event calendar — tournaments, school events, and a steady baseline between events to keep the page alive.</p>
       </div>
       <div class="scope-item">
         <div class="adapt-label">footage ownership</div>
         <p>milo maldives owns all final edited deliverables outright. kreetiv retains raw footage for portfolio use unless otherwise agreed in writing.</p>
       </div>
       <div class="scope-item">
-        <div class="adapt-label">underperformance clause</div>
-        <p>if a piece underperforms against agreed benchmarks, kreetiv delivers <span class="placeholder">[X]</span> optimization pass(es) — recut, re-caption, or reformat — at no extra cost, rather than an open-ended guarantee.</p>
-      </div>
-      <div class="scope-item">
         <div class="adapt-label">start date</div>
-        <p>production begins <span class="placeholder">[date]</span>, first delivery within <span class="placeholder">[X]</span> days of kickoff.</p>
+        <p>production begins the day the contract is signed, first delivery within 2 days of kickoff.</p>
       </div>
     </div>
     <p class="scope-note">this section exists so the next conversation is about numbers, not vision — everything above it in this deck is the "why," this is the "what."</p>
@@ -556,21 +597,6 @@
     <h2>our track record is local hospitality brands, not multinational fmcg. here's why that still works.</h2>
     <p class="honesty-line">our case studies to date are local restaurant and hospitality brands, not multinational packaged goods. that's a real difference, and we're not going to pretend otherwise. what we're offering isn't fmcg experience — it's production capacity and a review process built to fit inside nestlé's approval standards, sized correctly from day one.</p>
     <div class="client-list">past work: <span>the den, subcontinental kitchen, brie restaurant, burger city</span></div>
-
-    <div class="cap-stats">
-      <div class="cap-item">
-        <div class="n"><span class="placeholder">[X]</span></div>
-        <div class="l">person production crew — filming, editing, review</div>
-      </div>
-      <div class="cap-item">
-        <div class="n"><span class="placeholder">[X]</span></div>
-        <div class="l">assets/month sustained output capacity</div>
-      </div>
-      <div class="cap-item">
-        <div class="n"><span class="placeholder">[X]</span> days</div>
-        <div class="l">turnaround per asset, raw footage to approved final</div>
-      </div>
-    </div>
 
     <div class="adapt-label" style="margin-bottom:14px;">approval workflow — built for nestlé's review cycle, not a same-day local post</div>
     <div class="approval-flow">
